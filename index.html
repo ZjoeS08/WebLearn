@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebLearn - Интерактивный учебник</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Боковое меню -->
+        <div class="sidebar">
+            <div class="logo">
+                <h1>WebLearn</h1>
+            </div>
+            <div class="sections">
+                <button class="section-button active" data-section="html">
+                    <span class="icon">🌐</span>
+                    HTML
+                </button>
+                <button class="section-button" data-section="css">
+                    <span class="icon">🎨</span>
+                    CSS
+                </button>
+                <button class="section-button" data-section="js">
+                    <span class="icon">⚙️</span>
+                    JavaScript
+                </button>
+            </div>
+            <div class="lessons-list">
+                <!-- Сюда будут добавляться уроки -->
+            </div>
+        </div>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+            <div class="lesson-content">
+                <!-- Сюда будет загружаться контент урока -->
+            </div>
+        </main>
+    </div>
+
+    <div id="notifications-container" class="notifications-container"></div>
+
+    <!-- Подключение скриптов -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html> 
